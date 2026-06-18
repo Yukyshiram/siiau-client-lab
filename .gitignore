@@ -1,0 +1,9 @@
+.env
+*.har
+cookies.json
+debug/
+
+node_modules/
+trash/
+logs/
+latex/
